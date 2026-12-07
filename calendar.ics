@@ -1,0 +1,258 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//John Adams Calendar//Public School Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:John Adams School
+BEGIN:VEVENT
+UID:district-pdf-20260901-0@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:🏫 First day for students
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20260904-1@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:🟠 Early dismissal
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20260907-2@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:🔴 No school — Labor Day
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20260921-3@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:🔴 No school — Yom Kippur
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261008-4@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:🟠 Early dismissal — Staff PD
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261014-5@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261017
+SUMMARY:🟠 Early dismissal — Parent/teacher conferences
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261103-6@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:🟠 Early closing — Election Day
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261104-7@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:🔴 No school — Flex Day
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261105-8@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261107
+SUMMARY:🔴 No school — Teachers' Convention
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261125-9@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:🟠 Early dismissal
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261126-10@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261128
+SUMMARY:🔴 No school — Thanksgiving break
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261203-11@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:🟠 Early dismissal — Staff PD
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261223-12@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🟠 Early dismissal
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20261224-13@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:🔴 No school — Winter break / New Year's Day
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270115-14@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🟠 Early dismissal — Staff PD
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270118-15@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:🔴 No school — MLK Jr. Day
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270204-16@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🟠 Early dismissal — Staff PD
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270212-17@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:🟠 Early dismissal
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270215-18@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:🔴 No school — Presidents' Day
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270310-19@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🔴 No school — Eid al-Fitr
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270318-20@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+SUMMARY:🟠 Early dismissal — Parent/teacher conferences
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270325-21@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:🟠 Early dismissal
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270326-22@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270403
+SUMMARY:🔴 No school — Spring recess
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270506-23@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:🟠 Early dismissal — Staff PD
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270528-24@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🟠 Early dismissal
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270531-25@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:🔴 No school — Memorial Day
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270608-26@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:🟠 Early dismissal — Students
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:district-pdf-20270611-27@john-adams-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:🟠 Last day — Early dismissal
+DESCRIPTION:District 2026-2027 calendar updated June 24 2026. Subject to ch
+ anges.
+END:VEVENT
+END:VCALENDAR
